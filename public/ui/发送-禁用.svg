@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="32px" height="32px" viewBox="0 0 32 32" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>发送-禁用</title>
+    <defs>
+        <path d="M16,0 C24.836556,0 32,7.163444 32,16 C32,24.836556 24.836556,32 16,32 C7.163444,32 0,24.836556 0,16 C0,7.163444 7.163444,1.77635684e-15 16,0 Z" id="path-1"></path>
+        <rect id="path-3" x="0" y="0" width="16" height="16"></rect>
+    </defs>
+    <g id="切图" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="画板备份-2" transform="translate(-950, -577)">
+            <g id="发送-禁用" transform="translate(950, 577)">
+                <mask id="mask-2" fill="white">
+                    <use xlink:href="#path-1"></use>
+                </mask>
+                <use id="Rectangle-77备份-7" fill="#E0E2E9" xlink:href="#path-1"></use>
+                <g id="编组-17" mask="url(#mask-2)">
+                    <g transform="translate(8, 8)">
+                        <mask id="mask-4" fill="white">
+                            <use xlink:href="#path-3"></use>
+                        </mask>
+                        <g id="矩形" stroke="none" fill="none"></g>
+                        <g id="send" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" mask="url(#mask-4)">
+                            <g transform="translate(10.3333, 5.6667) rotate(-45) translate(-10.3333, -5.6667)translate(3.3333, -1.3333)" fill="#FFFFFF" fill-rule="nonzero" id="形状">
+                                <path d="M13.8571798,6.78806466 L0.373439289,0.0268788201 C0.318633888,-0.000527035689 0.25576887,-0.00697547235 0.196127698,0.00753351014 C0.0591141964,0.0413878026 -0.0263177518,0.180029191 0.00753264275,0.318670579 L1.39701074,5.99651906 C1.41796575,6.08196085 1.48083077,6.15128154 1.56465079,6.1786874 L3.94546188,6.99602674 L1.56626272,7.81336609 C1.48244269,7.84238406 1.41957767,7.91009264 1.40023459,7.99553443 L0.00753264275,13.6814435 C-0.00697466921,13.7410915 -0.000526975008,13.8039638 0.0268757254,13.8571634 C0.0897407439,13.98452 0.244485405,14.0361075 0.373439289,13.9732352 L13.8571798,7.25073999 C13.9071494,7.22655835 13.9474475,7.18464352 13.9732383,7.13628024 C14.0361033,7.00731151 13.9845218,6.85254903 13.8571798,6.78806466 Z"></path>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
